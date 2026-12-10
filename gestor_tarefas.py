@@ -33,3 +33,11 @@ class GestorTarefas:
 
     def listar_tarefas(self) -> list:
         return self.tarefas
+
+    def visualizar(self, tarefa_id: int):
+        tarefa = next(
+            (t for t in self.tarefas if t["tarefa_id"] == tarefa_id),
+            None
+        )
+
+        print(tarefa)
