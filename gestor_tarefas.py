@@ -9,8 +9,8 @@ class GestorTarefas:
         self.tarefas = []
         self.carregar_tarefas()
 
-    def adicionar(self, titulo: str, descricao: str = ""):
-        nova_tarefa = Tarefa(self.gerar_novo_id(), titulo, descricao)
+    def adicionar(self, titulo: str, descricao: str = "", concluido: bool = False) -> None:
+        nova_tarefa = Tarefa(self.gerar_novo_id(), titulo, descricao, concluido)
 
         self.tarefas.append(nova_tarefa.to_dict())
 
@@ -40,4 +40,7 @@ class GestorTarefas:
             None
         )
 
-        print(tarefa)
+        print(f"id: <{tarefa['tarefa_id']}>")
+        print(f"titulo: <{tarefa['titulo']}>")
+        print(f"descricao: <{tarefa['descricao']}>")
+        print(f"concluido: <{"Sim" if tarefa['concluido'] else "Não"}>")
