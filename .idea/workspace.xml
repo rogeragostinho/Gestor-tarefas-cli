@@ -2,8 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="7bc3e09f-3925-4a6f-8522-0811bf4f7f79" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/eliminar.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gestor_tarefas.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestor_tarefas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/concluir.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/soma.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/tarefas.json" beforeDir="false" afterPath="$PROJECT_DIR$/tarefas.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
