@@ -2,7 +2,7 @@
     {
         "tarefa_id": 1,
         "titulo": "Estudar Python",
-        "descricao": "Estudar unittes",
+        "descricao": "Estudar unittest",
         "concluido": false
     }
 ]
