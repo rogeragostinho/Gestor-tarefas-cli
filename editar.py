@@ -8,7 +8,7 @@ parser = argparse.ArgumentParser(
 parser.add_argument("id", type=int, help="id")
 parser.add_argument("--titulo", type=str)
 parser.add_argument("--descricao", type=str, default="")
-parser.add_argument("--concluida", type=bool, default=False)
+parser.add_argument("--concluida", action="store_true")
 
 args = parser.parse_args()
 gestor = GestorTarefas()
