@@ -9,7 +9,7 @@ class GestorTarefas:
         self.tarefas = []
         self.carregar_tarefas()
 
-    def adicionar(self, titulo: str, descricao: str = "", concluido: bool = False) -> None:
+    def adicionar(self, titulo: str, descricao: str = "", concluido: bool = False) -> Tarefa:
         nova_tarefa = Tarefa(self.gerar_novo_id(), titulo, descricao, concluido)
 
         self.tarefas.append(nova_tarefa.to_dict())
@@ -18,6 +18,7 @@ class GestorTarefas:
             json.dump(self.tarefas, file, indent=4, ensure_ascii=False)
 
         print("Tarefa adicionada")
+        return nova_tarefa
 
     def gerar_novo_id(self) -> int:
         return max(
