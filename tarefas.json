@@ -1,14 +1,8 @@
 [
     {
-        "tarefa_id": 7,
-        "titulo": "Não ir a escola hoje",
-        "descricao": "Tou energetico ainda kkk",
-        "concluido": true
-    },
-    {
-        "tarefa_id": 8,
-        "titulo": "Beber até cair",
-        "descricao": "Consiste em beber 24 escapes turbo, ate ficar com turbo",
+        "tarefa_id": 1,
+        "titulo": "Estudar Python",
+        "descricao": "Estudar unittest",
         "concluido": false
     }
 ]
